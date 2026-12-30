@@ -1,0 +1,11 @@
+{
+  "name": "velotio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun server.js",
+    "start": "bun server.js",
+    "sync": "bun scripts/sync-authentic.mjs && bun scripts/rebrand-velotio.mjs"
+  }
+}
