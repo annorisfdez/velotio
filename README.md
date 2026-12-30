@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/velotio/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Fvelotio-1D1D1F?style=for-the-badge&labelColor=F5F5F7" alt="Launch VELOTIO" />
+  <a href="https://annorisfdez.github.io/velotio/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Fvelotio-1D1D1F?style=for-the-badge&labelColor=F5F5F7" alt="Launch VELOTIO" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/velotio/">
+  <a href="https://annorisfdez.github.io/velotio/">
     <img src="velotio-demo.gif" alt="VELOTIO animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -72,7 +72,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/velotio.git
+git clone https://github.com/annorisfdez/velotio.git
 cd velotio
 bun server.js
 ```
@@ -80,5 +80,5 @@ bun server.js
 ---
 
 <p align="center">
-  <strong>VELOTIO</strong> · <a href="https://github.com/annoris/velotio">GitHub Repository</a> · <a href="https://annoris.github.io/velotio/">Live Demo</a>
+  <strong>VELOTIO</strong> · <a href="https://github.com/annorisfdez/velotio">GitHub Repository</a> · <a href="https://annorisfdez.github.io/velotio/">Live Demo</a>
 </p>
